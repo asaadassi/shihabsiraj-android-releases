@@ -1,0 +1,14 @@
+{
+    "format":  1,
+    "applicationId":  "app.shihab.siraj",
+    "tag":  "v1.3.0",
+    "version":  "1.3.0",
+    "apk":  {
+                "name":  "ShihabSiraj-android-1.3.0.apk",
+                "size":  26264793,
+                "sha256":  "f8191641e90030df65ab5833a129390116259cb94eab10ab16f34dbdae06609b",
+                "url":  "https://github.com/asaadassi/shihabsiraj-android-releases/releases/download/v1.3.0/ShihabSiraj-android-1.3.0.apk"
+            },
+    "builtAt":  "2026-12-24T03:06:05Z",
+    "notes":  "\u003c!-- update\r\nmandatory: false\r\n--\u003e\r\n\r\n\u003c!-- ar --\u003e\r\n## الجديد\r\n- عند تسجيل عضو جديد أو إعادة كلمة مروره يظهر رمز دخول مؤقت في نافذة ثابتة مع زر نسخ.\r\n- تسجيل ختمات طلاب الإقراء بخطوات مخصصة: الرواية والصفحات والأخطاء والتقدير.\r\n- صفحة نبذة الأستاذ.\r\n- أُزيل الرقم الوطني من بيانات الكادر، وصار رقم الهاتف اسم الدخول للعضو الجديد.\r\n\r\n\u003c!-- en --\u003e\r\n## New\r\n- Registering a staff member or resetting a password now shows a one-time sign-in code in a dialog with a copy button.\r\n- Recording khatmas for iqraa students: riwaya, pages, mistakes and grade.\r\n- Teacher profile page.\r\n- The national ID was removed from staff records; the phone number is now the sign-in name of a new member.\r\n"
+}
