@@ -1,14 +1,14 @@
 {
     "format":  1,
     "applicationId":  "app.shihab.siraj",
-    "tag":  "v1.3.3",
-    "version":  "1.3.3",
+    "tag":  "v1.3.4",
+    "version":  "1.3.4",
     "apk":  {
-                "name":  "ShihabSiraj-android-1.3.3.apk",
-                "size":  26265633,
-                "sha256":  "64a8c795de5da29ca0268827b2a3b661a07d0dde264574ad70a279c4196a3c3c",
-                "url":  "https://github.com/asaadassi/shihabsiraj-android-releases/releases/download/v1.3.3/ShihabSiraj-android-1.3.3.apk"
+                "name":  "ShihabSiraj-android-1.3.4.apk",
+                "size":  26265705,
+                "sha256":  "15890c1ca035fb261638f444fff47671d65f88a4ab45332fd63f238f20ff19a8",
+                "url":  "https://github.com/asaadassi/shihabsiraj-android-releases/releases/download/v1.3.4/ShihabSiraj-android-1.3.4.apk"
             },
-    "builtAt":  "2026-12-27T09:40:27Z",
-    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\n\u003c!-- ar --\u003e\n## إصلاحات\n- كتابة اسم المعهد وحده، مثل «tajriba»، تفتح موقعه مباشرة عند تسجيل الدخول.\n\n\u003c!-- en --\u003e\n## Fixes\n- Typing the institute\u0027s name alone (such as \"tajriba\") opens its site when signing in."
+    "builtAt":  "2026-12-27T11:35:16Z",
+    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\n\u003c!-- ar --\u003e\n## إصلاحات\n- لا يتجمد التطبيق عند إنهاء الحصة المباشرة.\n- سطور المصحف تملأ عرض الصفحة كما في المصحف المطبوع.\n\n\u003c!-- en --\u003e\n## Fixes\n- The app no longer freezes when a live session ends.\n- Mushaf lines fill the page width as in the printed mushaf.\n"
 }
